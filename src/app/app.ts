@@ -35,6 +35,7 @@ export class App {
 
   setTemperature() {
     this.temperatureSubject$.next(this.inputTemperature);
+    
   }
 
   setInputTemperature(event: Event) {
